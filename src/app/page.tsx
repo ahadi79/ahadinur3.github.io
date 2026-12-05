@@ -286,7 +286,7 @@ export default function HomePage() {
           >
             LinkedIn <span aria-hidden="true">↗</span>
           </a>
-          <a href="https://github.com/ahadi133" target="_blank" rel="noreferrer">
+          <a href="https://github.com/ahadi79" target="_blank" rel="noreferrer">
             GitHub <span aria-hidden="true">↗</span>
           </a>
         </div>
