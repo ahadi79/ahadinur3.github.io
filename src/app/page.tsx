@@ -280,7 +280,7 @@ export default function HomePage() {
         <div className="contact-links">
           <a href="mailto:ahadi.nur36@gmail.com">ahadi.nur36@gmail.com</a>
           <a
-            href="https://www.linkedin.com/in/ahadi-nur-m8055aan/"
+            href="https://www.linkedin.com/in/ahadi-nur/"
             target="_blank"
             rel="noreferrer"
           >
